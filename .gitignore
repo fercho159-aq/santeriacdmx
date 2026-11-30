@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Claude Code local-only
+.claude/settings.local.json
+
+# Backups originales (quedan en disco, no en repo)
+images/originals/
