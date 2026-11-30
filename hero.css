@@ -516,5 +516,5 @@ body{
     transition-duration: .01ms !important;
   }
   .hero__media video{ display: none; }
-  .hero__media{ background: url("../images/media/hero-poster.webp") center/cover no-repeat; }
+  .hero__media{ background: url("images/media/hero-poster.webp") center/cover no-repeat; }
 }
