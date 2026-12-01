@@ -814,8 +814,8 @@
 }
 .footer__top{
   display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr;
-  gap: clamp(32px, 5vw, 80px);
+  grid-template-columns: 1.1fr 1.1fr 1fr 1fr;
+  gap: clamp(28px, 4vw, 64px);
   margin-bottom: 80px;
 }
 .footer__top h4{

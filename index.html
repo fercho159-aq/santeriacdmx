@@ -37,50 +37,85 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://santeriacdmx.com/#templo",
-  "name": "Santería CDMX · Ile Ona Ire",
-  "alternateName": "Ile Ona Ire",
-  "description": "Templo Yoruba en Ciudad de México guiado por Babalawos e Olorishas formados en la tradición. Consultas, amarres, limpias, iniciaciones y toque de tambor. Desde 2010.",
-  "image": "https://santeriacdmx.com/images/media/og-image.jpg",
-  "logo": "https://santeriacdmx.com/images/cropped-santeria-logo.png",
-  "url": "https://santeriacdmx.com/",
-  "telephone": "+525612350083",
-  "priceRange": "$$",
-  "foundingDate": "2010",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Ciudad de México",
-    "addressRegion": "CDMX",
-    "addressCountry": "MX"
-  },
-  "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday",   "opens": "09:00", "closes": "12:00" },
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00" }
-  ],
-  "sameAs": [
-    "https://www.tiktok.com/@ileonaire",
-    "https://www.instagram.com/ileonaire/",
-    "https://wa.me/525612350083"
-  ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "187",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
-  "makesOffer": [
-    { "@type": "Offer", "name": "Consulta con Ekuele (Babalawo)" },
-    { "@type": "Offer", "name": "Consulta de caracol (Diloggún)" },
-    { "@type": "Offer", "name": "Amarres" },
-    { "@type": "Offer", "name": "Limpias espirituales" },
-    { "@type": "Offer", "name": "Protecciones" },
-    { "@type": "Offer", "name": "Entrega de santos (Guerreros)" },
-    { "@type": "Offer", "name": "Iniciaciones (Yoko Osha)" },
-    { "@type": "Offer", "name": "Rayamientos (Palo Mayombe)" },
-    { "@type": "Offer", "name": "Toque de cajón y güiro" },
-    { "@type": "Offer", "name": "Misas espirituales" }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://santeriacdmx.com/#org",
+      "name": "Santería CDMX · Ile Ona Ire",
+      "alternateName": "Ile Ona Ire",
+      "url": "https://santeriacdmx.com/",
+      "logo": "https://santeriacdmx.com/images/cropped-santeria-logo.png",
+      "foundingDate": "2010",
+      "sameAs": [
+        "https://www.tiktok.com/@ileonaire",
+        "https://www.instagram.com/ileonaire/",
+        "https://wa.me/525612350083"
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://santeriacdmx.com/#templo-cdmx",
+      "parentOrganization": { "@id": "https://santeriacdmx.com/#org" },
+      "name": "Santería CDMX · Ile Ona Ire — Sede CDMX",
+      "description": "Templo Yoruba en Ciudad de México guiado por Babalawos e Olorishas. Consultas, amarres, limpias, iniciaciones y toque de tambor. Desde 2010.",
+      "image": "https://santeriacdmx.com/images/media/og-image.jpg",
+      "url": "https://santeriacdmx.com/",
+      "telephone": "+525612350083",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Mariano Yáñez 71",
+        "addressLocality": "Iztacalco",
+        "addressRegion": "CDMX",
+        "postalCode": "08930",
+        "addressCountry": "MX"
+      },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday",   "opens": "09:00", "closes": "12:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00" }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "187",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "makesOffer": [
+        { "@type": "Offer", "name": "Consulta con Ekuele (Babalawo)" },
+        { "@type": "Offer", "name": "Consulta de caracol (Diloggún)" },
+        { "@type": "Offer", "name": "Amarres" },
+        { "@type": "Offer", "name": "Limpias espirituales" },
+        { "@type": "Offer", "name": "Protecciones" },
+        { "@type": "Offer", "name": "Entrega de santos (Guerreros)" },
+        { "@type": "Offer", "name": "Iniciaciones (Yoko Osha)" },
+        { "@type": "Offer", "name": "Rayamientos (Palo Mayombe)" },
+        { "@type": "Offer", "name": "Toque de cajón y güiro" },
+        { "@type": "Offer", "name": "Misas espirituales" }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://santeriacdmx.com/#templo-atizapan",
+      "parentOrganization": { "@id": "https://santeriacdmx.com/#org" },
+      "name": "Santería CDMX · Ile Ona Ire — Sede Atizapán",
+      "description": "Sede del templo Ile Ona Ire en Ciudad López Mateos, Estado de México. Consultas, limpias, iniciaciones y toque de tambor.",
+      "image": "https://santeriacdmx.com/images/media/og-image.jpg",
+      "url": "https://santeriacdmx.com/",
+      "telephone": "+525612350083",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Paseo de las Alamedas 124",
+        "addressLocality": "Ciudad López Mateos",
+        "addressRegion": "Estado de México",
+        "addressCountry": "MX"
+      },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday",   "opens": "09:00", "closes": "12:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00" }
+      ]
+    }
   ]
 }
 </script>
@@ -587,17 +622,28 @@
   <div class="shell">
     <div class="footer__top">
       <div>
-        <p class="kicker-gold">— Visítanos</p>
+        <p class="kicker-gold">— Sede CDMX</p>
         <p class="footer__address">
-          Templo Ile Ona Ire<br>
-          Ciudad de México<br>
-          <a class="link-gold" href="https://wa.me/525612350083" target="_blank" rel="noopener">+52 56 1235 0083</a>
+          Mariano Yáñez 71<br>
+          Col. Campamento 2 de Octubre<br>
+          Iztacalco, CDMX · C.P. 08930<br>
+          <a class="link-gold" href="https://www.google.com/maps/search/?api=1&query=Mariano+Y%C3%A1%C3%B1ez+71+Campamento+2+de+Octubre+Iztacalco+CDMX+08930" target="_blank" rel="noopener">Cómo llegar →</a>
+        </p>
+      </div>
+      <div>
+        <p class="kicker-gold">— Sede Atizapán</p>
+        <p class="footer__address">
+          Paseo de las Alamedas 124<br>
+          Col. Las Alamedas<br>
+          Cd. López Mateos, Edo. de México<br>
+          <a class="link-gold" href="https://www.google.com/maps/search/?api=1&query=Paseo+de+las+Alamedas+124+Las+Alamedas+Ciudad+Lopez+Mateos+Estado+de+Mexico" target="_blank" rel="noopener">Cómo llegar →</a>
         </p>
       </div>
       <div class="footer__hours">
-        <h4>Horarios</h4>
+        <h4>Horarios &amp; contacto</h4>
         <p><em>Lunes</em> · 9:00 — 12:00</p>
         <p><em>Sábado</em> · 9:00 — 17:00</p>
+        <p><a class="link-gold" href="https://wa.me/525612350083" target="_blank" rel="noopener">+52 56 1235 0083</a></p>
         <p><a href="mailto:contacto@santeria.com.mx">contacto@santeria.com.mx</a></p>
       </div>
       <div class="footer__social">
