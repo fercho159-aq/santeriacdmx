@@ -969,3 +969,14 @@
   70%  { box-shadow: 0 10px 30px -5px rgba(0,0,0,.6), 0 0 0 18px rgba(18,140,126,0); }
   100% { box-shadow: 0 10px 30px -5px rgba(0,0,0,.6), 0 0 0 0 rgba(18,140,126,0); }
 }
+
+/* links dentro de direcciones (mapas + footer) */
+.mapa__addr a,
+.footer__address a:not(.link-gold){
+  color: var(--vela);
+  text-decoration: none;
+  border-bottom: 1px solid var(--oro-deep);
+  transition: color .3s;
+}
+.mapa__addr a:hover,
+.footer__address a:not(.link-gold):hover{ color: var(--vela-core); }

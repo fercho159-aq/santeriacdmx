@@ -1,0 +1,195 @@
+/* =====================================================
+   Ile Ona Ire — Templo Nocturno · páginas de sede
+   (se carga después de hero.css y sections.css)
+   ===================================================== */
+
+/* ---------- Hero de sede: título más largo ---------- */
+.hero--sede .hero__title{
+  font-size: clamp(48px, 9.5vw, 136px);
+  gap: 0 .28em;
+}
+.hero--sede .hero__title .word--small{
+  font-size: .42em;
+  align-self: center;
+  font-weight: 500;
+  color: var(--oro);
+  letter-spacing: .1em;
+}
+.hero--sede .hero__lede strong{ color: var(--crema); font-weight: 500; }
+@media (max-width: 760px){
+  .hero--sede .hero__title{ font-size: clamp(42px, 13vw, 72px); }
+}
+
+/* ---------- Migas de pan ---------- */
+.breadcrumb{
+  font-family: var(--display);
+  font-size: 10px;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: var(--crema-mute);
+  margin: 0 0 48px;
+}
+.breadcrumb ol{ list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.breadcrumb li + li::before{ content: "/"; margin-right: 10px; color: var(--oro-deep); }
+.breadcrumb a{ color: var(--crema-soft); text-decoration: none; transition: color .3s; }
+.breadcrumb a:hover{ color: var(--vela); }
+.breadcrumb [aria-current]{ color: var(--oro); }
+
+/* ---------- Datos rápidos ---------- */
+.sede-facts{
+  background: #0a0503;
+  position: relative;
+  z-index: 10;
+  border-top: 1px solid rgba(200,162,99,.1);
+  border-bottom: 1px solid rgba(200,162,99,.1);
+}
+.sede-facts__grid{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.fact{
+  padding: clamp(28px, 4vw, 44px) clamp(18px, 2.4vw, 32px);
+  border-left: 1px solid rgba(200,162,99,.1);
+}
+.fact:first-child{ border-left: 0; }
+.fact h2{
+  font-family: var(--display);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: .34em;
+  text-transform: uppercase;
+  color: var(--oro);
+  margin: 0 0 14px;
+}
+.fact p{
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--crema);
+  margin: 0;
+}
+.fact p span{ color: var(--crema-mute); }
+.fact a{ color: var(--vela); text-decoration: none; border-bottom: 1px solid var(--oro-deep); }
+.fact a:hover{ color: var(--vela-core); }
+@media (max-width: 900px){
+  .sede-facts__grid{ grid-template-columns: 1fr 1fr; }
+  .fact:nth-child(3){ border-left: 0; }
+  .fact:nth-child(n+3){ border-top: 1px solid rgba(200,162,99,.1); }
+}
+@media (max-width: 520px){
+  .sede-facts__grid{ grid-template-columns: 1fr; }
+  .fact{ border-left: 0; border-top: 1px solid rgba(200,162,99,.1); }
+  .fact:first-child{ border-top: 0; }
+}
+
+/* ---------- Servicios: 12 en grid de 3 ---------- */
+.servicios .trabajos-compact{ border-bottom: 0; padding-top: 20px; }
+.servicios .t-compact h3 small{
+  display: block;
+  font-family: var(--body);
+  font-style: italic;
+  font-weight: 400;
+  font-size: .62em;
+  color: var(--vela);
+  margin-top: 6px;
+  letter-spacing: 0;
+}
+
+/* ---------- Cómo llegar ---------- */
+.llegar{
+  background: #0a0503;
+  padding: clamp(80px, 12vh, 140px) 0;
+  position: relative;
+  z-index: 10;
+  border-top: 1px solid rgba(200,162,99,.08);
+}
+.llegar__grid{
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+.llegar__copy p{
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.7;
+  color: var(--crema-soft);
+  margin: 0 0 20px;
+}
+.llegar__copy strong{ color: var(--crema); font-weight: 500; }
+.llegar address{
+  font-style: normal;
+  font-family: var(--display);
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--crema);
+  margin: 0 0 28px;
+  padding: 22px 24px;
+  border: 1px solid rgba(200,162,99,.25);
+  background: rgba(20,10,6,.5);
+}
+.llegar__actions{ display: flex; flex-wrap: wrap; gap: 14px 28px; margin-bottom: 36px; }
+.llegar .mapa__frame{
+  aspect-ratio: 4 / 3.4;
+  border: 1px solid rgba(200,162,99,.2);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.zonas h3{
+  font-family: var(--display);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: .34em;
+  text-transform: uppercase;
+  color: var(--oro);
+  margin: 0 0 16px;
+}
+.zonas ul{
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 10px;
+}
+.zonas li{
+  font-family: var(--body);
+  font-size: 15px;
+  color: var(--crema-soft);
+  padding: 6px 14px;
+  border: 1px solid rgba(200,162,99,.22);
+  border-radius: 999px;
+}
+@media (max-width: 860px){
+  .llegar__grid{ grid-template-columns: 1fr; }
+}
+
+/* ---------- Otra sede ---------- */
+.otra-sede{
+  background: var(--noche);
+  padding: clamp(70px, 10vh, 110px) 0;
+  position: relative;
+  z-index: 10;
+  border-top: 1px solid rgba(200,162,99,.08);
+}
+.otra-sede__card{
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 28px;
+  align-items: center;
+  padding: clamp(28px, 4vw, 48px);
+  border: 1px solid rgba(200,162,99,.2);
+  border-radius: 14px;
+  background: rgba(20,10,6,.5);
+}
+.otra-sede__card h2{
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(24px, 3vw, 36px);
+  color: var(--crema);
+  margin: 0 0 10px;
+}
+.otra-sede__card p{ margin: 0; color: var(--crema-soft); font-size: 16px; line-height: 1.6; }
+@media (max-width: 760px){
+  .otra-sede__card{ grid-template-columns: 1fr; }
+}
+
+/* indicador "Desciende" se encima con los botones en pantallas bajas */
+@media (max-height: 780px){
+  .hero--sede .hero__scroll{ display: none; }
+}
